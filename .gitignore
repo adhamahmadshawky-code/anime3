@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
